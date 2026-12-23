@@ -1,6 +1,6 @@
 # GraphLibrary.h 图算法库
 
-《图论与算法》课程期末项目：C++17 **header-only** 图算法库，覆盖课本正文主要算法（含第 8 章近似算法）。
+《问题求解》课程期末项目：C++17 **header-only** 图算法库，覆盖课本正文主要算法（含第 8 章近似算法）。
 
 - 唯一库文件：`GraphLibrary.h`，全部在 `namespace graphlib` 内，只需 `#include "GraphLibrary.h"`，无第三方依赖、无 `main`、无控制台输入输出。
 - `tests/`：自带测试 `test_graph_library.cpp`（22 组断言，含小规模暴力对拍）和三种一键脚本；编译产物默认写入 `tests/.build/`。
